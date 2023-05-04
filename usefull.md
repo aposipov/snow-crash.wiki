@@ -1,2 +1,3 @@
 ## strings
 ## ltrace
+## objdump
